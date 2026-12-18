@@ -10,4 +10,4 @@ spec:
     - protocol: TCP
       port: 5500       # External port
       targetPort: 5500 # Container port
-      needPort: 30500
+      nodePort: 30500
