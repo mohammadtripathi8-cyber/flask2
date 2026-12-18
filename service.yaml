@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: flask2-service
+spec:
+  type: NodePort
+  selector:
+    app: flask2
+  ports:
+    - protocol: TCP
+      port: 5500       # External port
+      targetPort: 5500 # Container port
+      needPort: 30500
